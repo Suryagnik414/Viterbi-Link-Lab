@@ -1,0 +1,1 @@
+At 3 dB over 38,400 information bits, BER was 0.00409 with soft decisions, 0.03398 with hard decisions and 0.02193 without coding.
